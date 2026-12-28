@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Mosaic.Plugin/Mosaic.Plugin.csproj" />
+  <Project Path="Mosaic.Runtime/Mosaic.Runtime.csproj" />
+  <Project Path="Mosaic.Plugin.Sample/Mosaic.Plugin.Sample.csproj" />
+</Solution>

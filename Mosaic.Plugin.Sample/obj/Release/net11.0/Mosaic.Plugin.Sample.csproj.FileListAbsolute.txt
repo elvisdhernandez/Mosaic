@@ -1,0 +1,15 @@
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/Mosaic.Plugin.Sample.deps.json
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/Mosaic.Plugin.Sample.dll
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/Mosaic.Plugin.Sample.pdb
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/Mosaic.Plugin.dll
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/Mosaic.Plugin.pdb
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/Mosaic.Plugin.Sample.csproj.AssemblyReference.cache
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/Mosaic.Plugin.Sample.GeneratedMSBuildEditorConfig.editorconfig
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/Mosaic.Plugin.Sample.AssemblyInfoInputs.cache
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/Mosaic.Plugin.Sample.AssemblyInfo.cs
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/Mosaic.Plugin.Sample.csproj.CoreCompileInputs.cache
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/Mosaic.P.6ECD3FDA.Up2Date
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/Mosaic.Plugin.Sample.dll
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/refint/Mosaic.Plugin.Sample.dll
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/Mosaic.Plugin.Sample.pdb
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/obj/Release/net11.0/ref/Mosaic.Plugin.Sample.dll

@@ -1,0 +1,5 @@
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/publish/Mosaic.Plugin.Sample.dll
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/publish/Mosaic.Plugin.Sample.deps.json
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/publish/Mosaic.Plugin.Sample.pdb
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/publish/Mosaic.Plugin.dll
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin.Sample/bin/Release/net11.0/publish/Mosaic.Plugin.pdb
