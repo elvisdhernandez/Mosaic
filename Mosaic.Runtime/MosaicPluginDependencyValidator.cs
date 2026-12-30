@@ -18,9 +18,11 @@ public static class MosaicPluginDependencyValidator
             foreach (var d in p.Metadata.Dependencies)
             {
 
-                var requiredPlugin = plugins.First(pl => pl.Metadata.Id == d.RequiredPluginId);
-                if (IsVersionInRange(d.VersionFrom, d.VersionTo, requiredPlugin.Metadata.Id))
-                    throw new Exception($"{p.Metadata.Id} requires {d.RequiredPluginId} in version range {d.VersionFrom} - {d.VersionTo}");
+                var requiredPlugin = plugins.FirstOrDefault(pl => pl.Metadata.Id == d.RequiredPluginId);
+                if (requiredPlugin is null || !IsVersionInRange(d.VersionFrom, d.VersionTo, requiredPlugin.Metadata.Version))
+                {
+                    throw new DependencyNotSatisfiedException(p.Metadata.Id, d.RequiredPluginId, d.VersionFrom, d.VersionTo);
+                }
                 var pluginNeighborList = n[requiredPlugin] ?? [];
                 pluginNeighborList.Add(p);
                 n[requiredPlugin] = pluginNeighborList;
@@ -39,16 +41,17 @@ public static class MosaicPluginDependencyValidator
             }
             foreach (var readyPlugin in count.Where(c => c.Value == 0))
             {
+                if (installOrder.Contains(readyPlugin.Key))
+                    continue;
                 processingQueue.Enqueue(readyPlugin.Key);
             }
         }
 
         if (installOrder.Count != plugins.Length)
-            throw new Exception("Circular references or invalid state in dependency resolution.");
+            throw new CircularReferencesDependenciesException("Circular references or invalid state in dependency resolution.");
 
-        return plugins;
+        return [.. installOrder];
     }
-
 
     public static bool IsVersionInRange(string minVersion, string maxVersion, string currentVersion)
     {
@@ -74,3 +77,8 @@ public static class MosaicPluginDependencyValidator
         return current >= min && current <= max;
     }
 }
+
+public class CircularReferencesDependenciesException(string message) : Exception(message) { }
+public class DependencyNotSatisfiedException(string notSatisfiedPluginId, string neededPluginId, string versionFrom, string versionTo)
+    : Exception($"Dependency not satisfied {notSatisfiedPluginId} needs {neededPluginId} Version {versionFrom} - {versionTo}")
+{ }
