@@ -420,8 +420,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
         "dependencies": {
-          "Mosaic.Plugin": "1.0.0",
-          "xunit.v3": "4.0.4"
+          "Mosaic.Plugin": "1.0.0"
         },
         "compile": {
           "bin/placeholder/Mosaic.Runtime.dll": {}

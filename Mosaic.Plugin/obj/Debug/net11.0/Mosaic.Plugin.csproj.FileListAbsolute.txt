@@ -5,9 +5,9 @@
 /home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/Mosaic.Plugin.AssemblyInfoInputs.cache
 /home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/Mosaic.Plugin.AssemblyInfo.cs
 /home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/Mosaic.Plugin.csproj.CoreCompileInputs.cache
+/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/Mosaic.Plugin.sourcelink.json
 /home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/Mosaic.Plugin.dll
 /home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/refint/Mosaic.Plugin.dll
 /home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/Mosaic.Plugin.pdb
 /home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/ref/Mosaic.Plugin.dll
 /home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/Mosaic.P.0A2AE00F.Up2Date
-/home/elvis/Documents/MosaicPlugin/Mosaic.Plugin/obj/Debug/net11.0/Mosaic.Plugin.sourcelink.json

@@ -38,6 +38,14 @@ public class DependencyValidatorTest
             .CheckDependenciesAndGetExecutionOrder(plugins: TestUtils.GetInvalidPluginVersionDependencies);
         Assert.Throws<DependencyNotSatisfiedException>(execute);
     }
+    
+    [Fact]
+    public void Test_NoPlugins_ReturnEmptyArray()
+    {
+
+        var plugins = MosaicPluginDependencyValidator.CheckDependenciesAndGetExecutionOrder(plugins: []);
+        Assert.Equal(plugins, []);
+    }
 }
 
 internal class TestUtils

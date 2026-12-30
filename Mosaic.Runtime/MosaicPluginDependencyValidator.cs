@@ -4,6 +4,13 @@ namespace Mosaic.Runtime;
 
 public static class MosaicPluginDependencyValidator
 {
+    /// <summary>
+    /// Checks that all the plugins can be installed with correct dependencies
+    /// </summary>
+    /// <param name="plugins"></param>
+    /// <returns>The plugins in installation order</returns>
+    /// <exception cref="DependencyNotSatisfiedException"></exception>
+    /// <exception cref="CircularReferencesDependenciesException"></exception>
     public static IMosaicPlugin[] CheckDependenciesAndGetExecutionOrder(IMosaicPlugin[] plugins)
     {
         var count = new Dictionary<IMosaicPlugin, int>();
@@ -30,22 +37,27 @@ public static class MosaicPluginDependencyValidator
         }
         List<IMosaicPlugin> installOrder = [];
         var processingQueue = new Queue<IMosaicPlugin>();
-        processingQueue.Enqueue(count.First(p => p.Value == 0).Key);
-        while (processingQueue.TryDequeue(out var p))
+
+        while (true)
         {
-            installOrder.Add(p);
-            var neighborsForCurrentIteration = n[p];
-            foreach (var countToDecrement in neighborsForCurrentIteration)
-            {
-                count[countToDecrement]--;
-            }
             foreach (var readyPlugin in count.Where(c => c.Value == 0))
             {
                 if (installOrder.Contains(readyPlugin.Key))
                     continue;
                 processingQueue.Enqueue(readyPlugin.Key);
             }
+            if (processingQueue.TryDequeue(out var p))
+            {
+                installOrder.Add(p);
+                var neighborsForCurrentIteration = n[p];
+                foreach (var countToDecrement in neighborsForCurrentIteration)
+                {
+                    count[countToDecrement]--;
+                }
+            }
+            else break;
         }
+
 
         if (installOrder.Count != plugins.Length)
             throw new CircularReferencesDependenciesException("Circular references or invalid state in dependency resolution.");

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mosaic.Plugin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e44437ccf6c901c62e901d5fa11d77b645017f5e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+378b994f4f752a1cdb2926f8df90e139599f5c33")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mosaic.Plugin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mosaic.Plugin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
