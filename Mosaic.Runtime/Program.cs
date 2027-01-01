@@ -8,19 +8,19 @@
 
 using Mosaic.Runtime;
 
-var pluginsDirectoryPath = Path.GetFullPath("./plugins");
+var pluginsDirectoryPath = Path.Combine(AppContext.BaseDirectory, "plugins");
 if (!Directory.Exists(pluginsDirectoryPath)) Directory.CreateDirectory(pluginsDirectoryPath);
 var plugins = MosaicPluginLoader.LoadPluginsForFolder(pluginsDirectoryPath);
 var pluginsExecuteOrder = MosaicPluginDependencyValidator.CheckDependenciesAndGetExecutionOrder(plugins);
+// create manifest
+PluginsManifestHandler.UpdatePluginsManifest(Path.Combine(AppContext.BaseDirectory, "plugins_manifest.json"),
+    pluginsExecuteOrder.Select(p => p.Metadata));
 
 
 
-
-
-
-foreach (var plugin in plugins)
+foreach (var plugin in pluginsExecuteOrder)
 {
     Console.WriteLine("== Plugin ==");
-    Console.WriteLine($"ID = {plugin.Metadata.Id}__V{plugin.Metadata.Version} | NAME = \"{plugin.Metadata.DisplayName}\"");
+    Console.WriteLine($"ID = {plugin.Metadata.Id} Version = {plugin.Metadata.Version} | NAME = \"{plugin.Metadata.DisplayName}\"");
     plugin.OnMosaicRuntimeStart();
 }
