@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mosaic.Runtime")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6cc16ab6a6ba619ae3050f8f33d4a203e10caeb4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5778f3e81610ef533313e46e4be2659d855385ff")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mosaic.Runtime")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mosaic.Runtime")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

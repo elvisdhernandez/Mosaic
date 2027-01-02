@@ -2,9 +2,25 @@
   "version": 4,
   "targets": {
     "net11.0": {
+      "LiteDB/5.0.21": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/LiteDB.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/LiteDB.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Mosaic.Plugin/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "LiteDB": "5.0.21"
+        },
         "compile": {
           "bin/placeholder/Mosaic.Plugin.dll": {}
         },
@@ -15,6 +31,26 @@
     }
   },
   "libraries": {
+    "LiteDB/5.0.21": {
+      "sha512": "ykJ7ffFl7P9YQKR/PLci6zupiLrsSCNkOTiw6OtzntH7d2kCYp5L1+3a/pksKgTEHcJBoPXFtg7VZSGVBseN9w==",
+      "type": "package",
+      "path": "litedb/5.0.21",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "AppVeyorSettings.json",
+        "LICENSE",
+        "icon_64x64.png",
+        "lib/net45/LiteDB.dll",
+        "lib/net45/LiteDB.xml",
+        "lib/netstandard1.3/LiteDB.dll",
+        "lib/netstandard1.3/LiteDB.xml",
+        "lib/netstandard2.0/LiteDB.dll",
+        "lib/netstandard2.0/LiteDB.xml",
+        "litedb.5.0.21.nupkg.sha512",
+        "litedb.nuspec"
+      ]
+    },
     "Mosaic.Plugin/1.0.0": {
       "type": "project",
       "path": "../Mosaic.Plugin/Mosaic.Plugin.csproj",

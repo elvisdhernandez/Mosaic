@@ -52,7 +52,9 @@ public class MosaicPluginLoader(string pluginDll) : AssemblyLoadContext(true)
 
     protected override Assembly? Load(AssemblyName assemblyName)
     {
-        if (assemblyName.Name == "Mosaic.Runtime" || assemblyName.Name == "Mosaic.Plugin")
+        if (assemblyName.Name == "Mosaic.Runtime"
+            || assemblyName.Name == "Mosaic.Plugin"
+            || assemblyName.Name == "LiteDB")
             return null;
 
         var path = Resolver.ResolveAssemblyToPath(assemblyName);

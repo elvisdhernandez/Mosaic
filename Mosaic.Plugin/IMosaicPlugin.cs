@@ -1,4 +1,6 @@
-﻿namespace Mosaic.Plugin;
+﻿using LiteDB;
+
+namespace Mosaic.Plugin;
 
 public interface IMosaicPlugin
 {
@@ -10,8 +12,9 @@ public interface IMosaicPlugin
 
 public class MosaicContext
 {
-    public required List<IMosaicPlugin> Plugins { get; set; }
-    public required string Cwd { get; set; }
+    public required List<IMosaicPlugin> Plugins { get; init; }
+    public required string PluginWorkDirectory { get; init; }
+    public required Func<LiteDatabase> DatabaseFactory { get; init; }
 }
 
 /// <summary>

@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "7JHWRMg1KKA=",
+  "dgSpecHash": "xqrGSdQ/9c8=",
   "success": true,
   "projectFilePath": "/home/elvis/Documents/MosaicPlugin/Mosaic.Runtime/Mosaic.Runtime.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/home/elvis/.nuget/packages/litedb/5.0.21/litedb.5.0.21.nupkg.sha512"
+  ],
   "logs": []
 }

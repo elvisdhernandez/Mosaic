@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "BrNHbofxIFY=",
+  "dgSpecHash": "hGifaYrUjTM=",
   "success": true,
   "projectFilePath": "/home/elvis/Documents/MosaicPlugin/Mosaic.Runtime.Test/Mosaic.Runtime.Test.csproj",
   "expectedPackageFiles": [
+    "/home/elvis/.nuget/packages/litedb/5.0.21/litedb.5.0.21.nupkg.sha512",
     "/home/elvis/.nuget/packages/microsoft.applicationinsights/2.23.0/microsoft.applicationinsights.2.23.0.nupkg.sha512",
     "/home/elvis/.nuget/packages/microsoft.bcl.asyncinterfaces/6.0.0/microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
     "/home/elvis/.nuget/packages/microsoft.testing.extensions.telemetry/2.5.3/microsoft.testing.extensions.telemetry.2.5.3.nupkg.sha512",
